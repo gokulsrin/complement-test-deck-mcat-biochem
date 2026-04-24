@@ -1,0 +1,21 @@
+[deck]
+title       = "MCAT Biochem Essentials"
+summary     = "High-yield biochemistry for the MCAT — amino acids, enzyme kinetics, and core metabolism."
+description = """
+A 20-card starter deck covering the biochem topics premeds get tested on most:
+amino acid classification, Michaelis-Menten kinetics, inhibition patterns, and
+the energetics of glycolysis / TCA / ETC. Authored as the seed test deck for
+Complement's GitHub-rooted shared deck pipeline.
+"""
+keywords    = ["mcat", "biochem", "premed"]
+
+[sync]
+media_root = "media/"
+
+[[models]]
+name   = "Basic"
+fields = ["Front", "Back", "Extra"]
+
+[[models]]
+name   = "Cloze"
+fields = ["Text", "Extra"]
